@@ -6,7 +6,7 @@
 Summary:	Lua 5.4 compatibility runtime
 Name:		lua5.4
 Version:	5.4.9
-Release:	1
+Release:	2
 License:	MIT
 Group:		Development/Other
 Url:		https://www.lua.org/
